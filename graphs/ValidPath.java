@@ -5,6 +5,8 @@ import java.util.Queue;
 
 public class ValidPath {
     
+    // TC: O(A*B*C)
+    // SC:(A*B)
     public String solve(int A, int B, int C, int D, int[] E, int[] F) {
 
         boolean[][] blocked = new boolean[A + 1][B + 1];
